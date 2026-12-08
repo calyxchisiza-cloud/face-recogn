@@ -22,7 +22,7 @@ setup(
     packages=find_packages(exclude=("docs", "tests", "scripts")),
     include_package_data=True,
     install_requires=[
-        "numpy",
+        "numpy>=1.26,<2",
         "onnx",
         "onnxruntime",
         "Pillow",

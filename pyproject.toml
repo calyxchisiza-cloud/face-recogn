@@ -1,3 +1,24 @@
+[project]
+name = "face-recogn"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    "sqlalchemy>=2.0",
+    "pydantic-settings>=2.6",
+    "python-multipart>=0.0.12",
+    "numpy>=1.26,<2",
+    "opencv-python-headless>=4.10,<4.13",
+    "pillow>=10.4",
+    "onnx>=1.16",
+    "onnxruntime>=1.19",
+    "scikit-image>=0.24",
+    "requests>=2.32",
+    "tqdm>=4.66",
+    "psycopg[binary]>=3.2",
+]
+
 [tool.vercel]
 entrypoint = "app.main:app"
 

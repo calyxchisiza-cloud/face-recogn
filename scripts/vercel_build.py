@@ -24,7 +24,8 @@ def install_insightface() -> None:
 def download_models() -> None:
     destination = ROOT / "models" / "buffalo_l"
     destination.mkdir(parents=True, exist_ok=True)
-    if all((destination / name).is_file() for name in KEEP):
+    minimum = {"det_10g.onnx": 1_000_000, "w600k_r50.onnx": 10_000_000}
+    if all((destination / name).is_file() and (destination / name).stat().st_size >= minimum[name] for name in KEEP):
         print("Recognition models already present.")
         return
     print("Downloading buffalo_l. Only the detector and ArcFace files are kept.")

@@ -5,6 +5,8 @@ __pycache__/
 data/
 models/
 .env
+.env.local
+.vercel/
 insightface-0.7.3/
 .tmp-insightface.tar.gz
 .tmp-insightface/
