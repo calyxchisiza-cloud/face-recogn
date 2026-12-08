@@ -21,7 +21,7 @@ def test_marker_survives_image_codec():
 def test_try_page_is_served(client):
     response = client.get("/try")
     assert response.status_code == 200
-    assert "Scan face" in response.text
+    assert "Turn on camera" in response.text
     assert "Save registration" in response.text
 
 
