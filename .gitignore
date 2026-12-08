@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+models/
+.env
+insightface-0.7.3/
+.tmp-insightface.tar.gz
+.tmp-insightface/

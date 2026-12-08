@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app/main.py": {
+      "maxDuration": 60,
+      "includeFiles": "models/buffalo_l/**",
+      "excludeFiles": "{tests/**,.venv/**,data/**,**/.pytest_cache/**,**/__pycache__/**}"
+    }
+  }
+}
